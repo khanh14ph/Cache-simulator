@@ -19,3 +19,4 @@ make all
 | -f | int | Blocking Factor: Tile size for the mxm_block algorithm. | 32 |
 | -l | none | Enable L2: Flag to add an L2 cache between L1 and RAM. | false |
 | -p | none | Print Solution: Flag to output the final data results. | true |# Cache-simulator
+# Cache-simulator
