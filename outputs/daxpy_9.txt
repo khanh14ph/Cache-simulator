@@ -1,0 +1,21 @@
+INFO: Running with L1 Only Hierarchy
+INPUTS=========================================
+Ram Size =                       216 bytes
+L1 Cache Size =                  65536 bytes
+Block Size =                     64 bytes
+L1 Total Blocks in Cache =       1024
+L1 Associativity =               2
+L1 Number of Sets =              512
+Replacement Policy =             LRU
+Algorithm =                      daxpy
+Matrix/Vector dimension =        9
+DAXPY result: [0.0, 5.0, 10.0, 15.0, 20.0, 25.0, 30.0, 35.0, 40.0]
+RESULTS========================================
+Instruction count:        81
+L1 Read hits:             27
+L1 Read misses:           0
+L1 Read miss rate:        0.00%
+L1 Write hits:            32
+L1 Write misses:          4
+L1 Write miss rate:       11.11%
+RAM Accesses:             40

@@ -1,0 +1,34 @@
+cache_sim.cpp: In member function 'virtual DataBlock Cache::getBlock(Address, bool)':
+cache_sim.cpp:154:21: error: 'justCountedWrite' was not declared in this scope
+                     justCountedWrite = true; // Flag that we already counted this write
+                     ^~~~~~~~~~~~~~~~
+cache_sim.cpp:157:21: error: 'justCountedWrite' was not declared in this scope
+                     justCountedWrite = false;
+                     ^~~~~~~~~~~~~~~~
+cache_sim.cpp:179:13: error: 'justCountedWrite' was not declared in this scope
+             justCountedWrite = true; // Flag that we already counted this write
+             ^~~~~~~~~~~~~~~~
+cache_sim.cpp:182:13: error: 'justCountedWrite' was not declared in this scope
+             justCountedWrite = false;
+             ^~~~~~~~~~~~~~~~
+cache_sim.cpp: In member function 'virtual void Cache::setBlock(Address, DataBlock, bool)':
+cache_sim.cpp:210:17: error: 'justCountedWrite' was not declared in this scope
+             if (justCountedWrite) {
+                 ^~~~~~~~~~~~~~~~
+cache_sim.cpp: In member function 'virtual DataBlock Cache::getBlock(Address, bool)':
+cache_sim.cpp:154:21: error: 'justCountedWrite' was not declared in this scope
+                     justCountedWrite = true; // Flag that we already counted this write
+                     ^~~~~~~~~~~~~~~~
+cache_sim.cpp:157:21: error: 'justCountedWrite' was not declared in this scope
+                     justCountedWrite = false;
+                     ^~~~~~~~~~~~~~~~
+cache_sim.cpp:179:13: error: 'justCountedWrite' was not declared in this scope
+             justCountedWrite = true; // Flag that we already counted this write
+             ^~~~~~~~~~~~~~~~
+cache_sim.cpp:182:13: error: 'justCountedWrite' was not declared in this scope
+             justCountedWrite = false;
+             ^~~~~~~~~~~~~~~~
+cache_sim.cpp: In member function 'virtual void Cache::setBlock(Address, DataBlock, bool)':
+cache_sim.cpp:210:17: error: 'justCountedWrite' was not declared in this scope
+             if (justCountedWrite) {
+                 ^~~~~~~~~~~~~~~~

@@ -1,0 +1,29 @@
+INFO: Running with L1 + L2 Hierarchy
+INPUTS=========================================
+Ram Size =                       5529600 bytes
+L1 Cache Size =                  32768 bytes
+Block Size =                     64 bytes
+L1 Total Blocks in Cache =       512
+L1 Associativity =               8
+L1 Number of Sets =              64
+Replacement Policy =             LRU
+Algorithm =                      blocked mxm
+MXM Blocking Factor =            32
+Matrix/Vector dimension =        480
+RESULTS========================================
+Instruction count:        449971200
+L1 Read hits:             223724100
+L1 Read misses:           915900
+L1 Read miss rate:        0.41%
+L1 Write hits:            4060800
+L1 Write misses:          86400
+L1 Write miss rate:       2.08%
+L2 Read hits:             23100
+L2 Read misses:           979200
+L2 Read miss rate:        97.70%
+L2 Write hits:            4147200
+L2 Write misses:          0
+L2 Write miss rate:       0.00%
+Total Read Hits (L1+L2):  223747200
+Total Write Hits (L1+L2): 8208000
+RAM Accesses:             5126400

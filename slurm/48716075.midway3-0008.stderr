@@ -1,0 +1,18 @@
+terminate called after throwing an instance of 'std::logic_error'
+  what():  basic_string::_M_construct null not valid
+/var/spool/slurm/d/job48716075/slurm_script: line 40: 3284280 Aborted                 (core dumped) ./main -a mxm -d $n -f 32
+terminate called after throwing an instance of 'std::logic_error'
+  what():  basic_string::_M_construct null not valid
+/var/spool/slurm/d/job48716075/slurm_script: line 40: 3284283 Aborted                 (core dumped) ./main -a mxm_block -d $n -f 32
+terminate called after throwing an instance of 'std::logic_error'
+  what():  basic_string::_M_construct null not valid
+/var/spool/slurm/d/job48716075/slurm_script: line 40: 3284292 Aborted                 (core dumped) ./main -a mxm -d $n -f 32
+terminate called after throwing an instance of 'std::logic_error'
+  what():  basic_string::_M_construct null not valid
+/var/spool/slurm/d/job48716075/slurm_script: line 40: 3284300 Aborted                 (core dumped) ./main -a mxm_block -d $n -f 32
+terminate called after throwing an instance of 'std::logic_error'
+  what():  basic_string::_M_construct null not valid
+/var/spool/slurm/d/job48716075/slurm_script: line 52: 3284309 Aborted                 (core dumped) ./main -a mxm -d $n -f 8
+terminate called after throwing an instance of 'std::logic_error'
+  what():  basic_string::_M_construct null not valid
+/var/spool/slurm/d/job48716075/slurm_script: line 52: 3284317 Aborted                 (core dumped) ./main -a mxm_block -d $n -f 8

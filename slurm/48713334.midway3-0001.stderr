@@ -1,0 +1,3 @@
+/var/spool/slurm/d/job48713334/slurm_script: line 24: 198058 Segmentation fault      (core dumped) ./main -b $n
+/var/spool/slurm/d/job48713334/slurm_script: line 24: 198061 Segmentation fault      (core dumped) ./main -b $n
+/var/spool/slurm/d/job48713334/slurm_script: line 24: 198070 Segmentation fault      (core dumped) ./main -b $n

@@ -1,0 +1,5 @@
+cache_sim.cpp: In function 'void runMxM(Cpu&, int)':
+cache_sim.cpp:362:26: error: 'class Cpu' has no member named 'AddDouble'; did you mean 'addDouble'?
+                 sum =cpu.AddDouble(sum, cpu.multDouble(a_ik, b_kj)); // sum += A[i][k] * B[k][j]
+                          ^~~~~~~~~
+                          addDouble

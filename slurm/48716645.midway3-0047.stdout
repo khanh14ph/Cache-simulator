@@ -1,0 +1,123 @@
+Testing dimension 480
+mxm
+--- Cache Simulator Configuration ---
+Cache Size:    65536 bytes
+Block Size:    64 bytes
+Associativity: 1024-way
+Replacement:   LRU
+Algorithm:     mxm
+Dimension:     480
+Print Solution: Yes
+Running MXM...
+MXM Complete.
+--- Cache Performance ---
+Total Instructions: 443289600
+L1 Cache Hits (Read): 207331202
+L1 Cache Misses (Read): 13852798
+L1 Cache miss rate (Read): 0.0626302
+L1 Cache Hits (Write): 806400
+L1 Cache Misses (Write): 115200
+L1 Cache miss rate (Write): 0.125
+--------------------------
+mxm_block
+--- Cache Simulator Configuration ---
+Cache Size:    65536 bytes
+Block Size:    64 bytes
+Associativity: 1024-way
+Replacement:   LRU
+Algorithm:     mxm_block
+Dimension:     480
+Print Solution: Yes
+Running MXM Block...
+MXM Block Complete.
+--- Cache Performance ---
+Total Instructions: 449971200
+L1 Cache Hits (Read): 223747200
+L1 Cache Misses (Read): 892800
+L1 Cache miss rate (Read): 0.00397436
+L1 Cache Hits (Write): 4060800
+L1 Cache Misses (Write): 86400
+L1 Cache miss rate (Write): 0.0208333
+--------------------------
+Testing dimension 512
+mxm
+--- Cache Simulator Configuration ---
+Cache Size:    65536 bytes
+Block Size:    64 bytes
+Associativity: 1024-way
+Replacement:   LRU
+Algorithm:     mxm
+Dimension:     512
+Print Solution: Yes
+Running MXM...
+MXM Complete.
+--- Cache Performance ---
+Total Instructions: 537919488
+L1 Cache Hits (Read): 251625474
+L1 Cache Misses (Read): 16809982
+L1 Cache miss rate (Read): 0.0626221
+L1 Cache Hits (Write): 917504
+L1 Cache Misses (Write): 131072
+L1 Cache miss rate (Write): 0.125
+--------------------------
+mxm_block
+--- Cache Simulator Configuration ---
+Cache Size:    65536 bytes
+Block Size:    64 bytes
+Associativity: 1024-way
+Replacement:   LRU
+Algorithm:     mxm_block
+Dimension:     512
+Print Solution: Yes
+Running MXM Block...
+MXM Block Complete.
+--- Cache Performance ---
+Total Instructions: 546045952
+L1 Cache Hits (Read): 271548416
+L1 Cache Misses (Read): 1081344
+L1 Cache miss rate (Read): 0.00396635
+L1 Cache Hits (Write): 4882432
+L1 Cache Misses (Write): 98304
+L1 Cache miss rate (Write): 0.0197368
+--------------------------
+Testing dimension 488
+mxm
+--- Cache Simulator Configuration ---
+Cache Size:    65536 bytes
+Block Size:    64 bytes
+Associativity: 1024-way
+Replacement:   LRU
+Algorithm:     mxm
+Dimension:     488
+Print Solution: Yes
+Running MXM...
+MXM Complete.
+--- Cache Performance ---
+Total Instructions: 465809664
+L1 Cache Hits (Read): 217871994
+L1 Cache Misses (Read): 14556550
+L1 Cache miss rate (Read): 0.0626281
+L1 Cache Hits (Write): 833504
+L1 Cache Misses (Write): 119072
+L1 Cache miss rate (Write): 0.125
+--------------------------
+mxm_block
+--- Cache Simulator Configuration ---
+Cache Size:    65536 bytes
+Block Size:    64 bytes
+Associativity: 1024-way
+Replacement:   LRU
+Algorithm:     mxm_block
+Dimension:     488
+Print Solution: Yes
+Running MXM Block...
+MXM Block Complete.
+--- Cache Performance ---
+Total Instructions: 494625088
+L1 Cache Hits (Read): 245079944
+L1 Cache Misses (Read): 1875384
+L1 Cache miss rate (Read): 0.00759402
+L1 Cache Hits (Write): 15151912
+L1 Cache Misses (Write): 89304
+L1 Cache miss rate (Write): 0.00585938
+--------------------------

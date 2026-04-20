@@ -1,0 +1,2 @@
+./main: invalid option -- '-'
+Usage: ./cache-sim [-c size] [-b block] [-n assoc] [-r repl] [-a alg] [-d dim] [-p]

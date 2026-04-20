@@ -1,0 +1,10 @@
+cache_sim.cpp: In function 'int main(int, char**)':
+cache_sim.cpp:437:22: error: expected ';' before 'default'
+                 break
+                      ^
+                      ;
+             default:
+             ~~~~~~~   
+/var/spool/slurm/d/job48713733/slurm_script: line 24: 199304 Segmentation fault      (core dumped) ./main -b $n
+/var/spool/slurm/d/job48713733/slurm_script: line 24: 199307 Segmentation fault      (core dumped) ./main -b $n
+/var/spool/slurm/d/job48713733/slurm_script: line 24: 199316 Segmentation fault      (core dumped) ./main -b $n

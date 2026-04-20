@@ -1,0 +1,51 @@
+--- Cache Simulator Configuration ---
+Cache Size:    32768 bytes
+Block Size:    64 bytes
+Associativity: 8-way
+Replacement:   LRU
+Algorithm:     mxm_block
+Dimension:     480
+Print Solution: Yes
+Use L2 Cache: No
+Tile Size (for blocked MXM): 32
+-----------------------------------
+Running MXM Block...
+MXM Block Complete.
+--- Cache Performance ---
+Total Instructions: 449971200
+L1 Cache Hits (Read): 223724100
+L1 Cache Misses (Read): 915900
+L1 Cache miss rate (Read): 0.00407719
+L1 Cache Hits (Write): 4060800
+L1 Cache Misses (Write): 86400
+L1 Cache miss rate (Write): 0.0208333
+RAM Accesses: 5149500
+--- Cache Simulator Configuration ---
+Cache Size:    32768 bytes
+Block Size:    64 bytes
+Associativity: 8-way
+Replacement:   LRU
+Algorithm:     mxm_block
+Dimension:     480
+Print Solution: Yes
+Use L2 Cache: Yes
+Tile Size (for blocked MXM): 32
+-----------------------------------
+Using L2 Cache...
+Running MXM Block...
+MXM Block Complete.
+--- Cache Performance ---
+Total Instructions: 449971200
+L1 Cache Hits (Read): 223724100
+L1 Cache Misses (Read): 915900
+L1 Cache miss rate (Read): 0.00407719
+L1 Cache Hits (Write): 4060800
+L1 Cache Misses (Write): 86400
+L1 Cache miss rate (Write): 0.0208333
+L2 Cache Hits (Read): 23100
+L2 Cache Misses (Read): 892800
+L2 Cache miss rate (Read): 0.974779
+L2 Cache Hits (Write): 0
+L2 Cache Misses (Write): 86400
+L2 Cache miss rate (Write): 1
+RAM Accesses: 5126400
